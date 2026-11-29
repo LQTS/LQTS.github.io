@@ -350,6 +350,11 @@ strong {
   display: block;
 }
 
+#pub-list-preprint .pub-media img {
+  object-fit: contain;
+  background: #ffffff;
+}
+
 .pub-placeholder {
   color: var(--muted);
   font-size: 13px;

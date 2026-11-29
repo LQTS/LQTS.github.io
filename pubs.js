@@ -247,6 +247,35 @@ const PUBLICATIONS = [
     badges: ["Oral"],
   },
   {
+    title: "Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations",
+    authors:
+      "Ziang Ren*, Zifan Wang*, Zhuoyang Li*, Benhao Qin, Haoyang Li, Qingtao Liu, Xuchuan Chen, Zekun Qi, He Wang, Yanchao Yang, Li Yi",
+    type: "preprint",
+    // Figure 1: https://arxiv.org/html/2611.32353v1/teaser.png
+    image: "./images/paper/Any2Act.png",
+    conference: "arXiv 2026",
+    links: {
+      "project page": "https://any2act.github.io/",
+      arxiv: "https://arxiv.org/abs/2611.32353",
+      paper: "https://arxiv.org/pdf/2611.32353",
+    },
+    badges: ["Preprint"],
+  },
+  {
+    title: "DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation",
+    authors:
+      "Hongjia Liu, Dacheng Zhou, Minghao Fu, Chuanjun Guo, Tianze Wang, Qingtao Liu, He Wang, Li Yi",
+    type: "preprint",
+    // Figure 1: https://arxiv.org/html/2611.32654v1/figures/dexrsi_workflow.png
+    image: "./images/paper/DexWAC.png",
+    conference: "arXiv 2026",
+    links: {
+      arxiv: "https://arxiv.org/abs/2611.32654",
+      paper: "https://arxiv.org/pdf/2611.32654",
+    },
+    badges: ["Preprint"],
+  },
+  {
     title: "Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies",
     authors:
       "Galbot Team: Xuchuan Chen, Xiaoqian Cheng, Yu Deng, Lihe Ding, Shaocong Dong, Xiangjun Gao, Haozhe Jia, Zekai Li, Zhoujian Li, Yunrui Lian, Sikai Liang, Chenghuai Lin, Dairu Liu, Jiahang Liu, Qingtao Liu, Yuxuan Ma, Zekun Qi, Jiayi Su, He Wang, Ruochen Xu, Tianyu Xu, Xudong Xu, Zhe Xu, Mi Yan, Siming Yan, Li Yi, Ruixi Yu, Jinlu Zhang, Yintianrun Zhang, Zhikai Zhang, Zhizheng Zhang, Yixin Zheng, Weiyi Zhu",
